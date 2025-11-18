@@ -1,0 +1,1 @@
+O screenmatch é um projeto para consolidar os conhecimentos basicos de arquitetura de projetos, divisão de responsabilidades entre as classes, utilização de records, tratamento de excecções, escrita e leitura de arquivos, consumir APIs e fazer a serialização de json/texto.
