@@ -1,0 +1,1 @@
+Titulo{nome='Dr. T & the Women', anoDeLancamento=2000, includeNoPlane=false, somaDasAvaliacoes=0.0, totalDeAvaliacoes=0, duracaoEmMinutos=122}
